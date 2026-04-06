@@ -1,0 +1,22 @@
+<h2>Produtos</h2>
+
+<div *ngIf="produtos.length > 0; else semProdutos">
+  <div class="card" *ngFor="let produto of produtos">
+    <h3>{{ produto.nome }}</h3>
+    <p><strong>ID:</strong> {{ produto.id }}</p>
+    <p><strong>Preço:</strong> R$ {{ produto.preco }}</p>
+    <p><strong>Descrição:</strong> {{ produto.descricao }}</p>
+    <p><strong>Status:</strong> {{ produto.emEstoque ? 'Em estoque' : 'Fora de estoque' }}</p>
+
+    <button
+      (click)="comprar(produto.id)"
+      [disabled]="!produto.emEstoque"
+      [ngClass]="{ 'botao-cinza': !produto.emEstoque }">
+      Comprar
+    </button>
+  </div>
+</div>
+
+<ng-template #semProdutos>
+  <p>Nenhum produto disponível no momento</p>
+</ng-template>

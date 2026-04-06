@@ -1,0 +1,12 @@
+button {
+  margin-bottom: 20px;
+  padding: 10px 15px;
+  cursor: pointer;
+}
+
+.banner {
+  background-color: #ffe082;
+  padding: 20px;
+  border-radius: 8px;
+  border: 1px solid #ffca28;
+}

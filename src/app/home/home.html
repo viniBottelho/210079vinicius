@@ -1,0 +1,8 @@
+<h2>Página Inicial</h2>
+
+<button (click)="toggleBanner()">Mostrar/Ocultar Banner</button>
+
+<div *ngIf="showBanner" class="banner">
+  <h3>Promoção Especial</h3>
+  <p>Descontos de até 30% em produtos selecionados.</p>
+</div>
